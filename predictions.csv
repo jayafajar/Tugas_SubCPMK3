@@ -1,0 +1,6 @@
+﻿query_id,query_text,predicted_solution,top_5_case_ids
+1,Tergugat telah menyerobot tanah milik penggugat dan mendirikan bangunan di atasnya tanpa izin sehingga penggugat mengalami kerugian materiil yang besar.,Tolak,"29, 23, 35, 28, 22"
+2,Tergugat melakukan penipuan dalam jual beli tanah dengan menggunakan sertifikat palsu sehingga penggugat kehilangan hak atas tanah warisan orang tuanya.,Tolak,"2, 29, 9, 22, 18"
+3,Tergugat secara melawan hukum telah menguasai aset perusahaan penggugat dan menolak mengembalikan barang-barang inventaris senilai miliaran rupiah.,Tolak,"29, 22, 23, 38, 28"
+4,Penggugat menggugat tergugat karena telah mencemarkan nama baik penggugat melalui penyebaran informasi tidak benar di depan publik yang menyebabkan kerugian immaterial.,Tolak,"29, 22, 23, 40, 28"
+5,Tergugat selaku pengembang perumahan tidak menyelesaikan pembangunan sesuai perjanjian sehingga penggugat mengalami kerugian atas uang muka yang telah dibayarkan.,Tolak,"22, 29, 35, 23, 38"

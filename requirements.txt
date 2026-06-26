@@ -1,0 +1,7 @@
+pdfplumber==0.11.10
+pandas==2.3.3
+numpy==2.2.6
+Sastrawi==1.0.1
+scikit-learn==1.7.2
+pyarrow==24.0.0
+openpyxl

@@ -1,0 +1,4 @@
+﻿Model,Accuracy,Precision,Recall,F1-Score
+CBR (Cosine Similarity),0.375,0.21428571428571427,0.375,0.2727272727272727
+SVM (Linear Kernel),0.5,0.25,0.5,0.3333333333333333
+Naive Bayes,0.5,0.25,0.5,0.3333333333333333
